@@ -10,7 +10,7 @@ The simulator shows a flash drum with a feed heater and a pressure let-down valv
 8. Binary check: enter a benzene–toluene feed with z₁ = 0.40, flash at 98.25 °C, and compare ψ with the lever-rule result of Experiment 1.<br>
 9. Export the data and answer the post-test.<br>
 Observation Table 1. Flash at P = 101.325 kPa<br>
-Img src<br>
+<c><image src="images/observatiob table1.png"></c><br>
 Observation Table 2. Effect of pressure at T = 110 °C<br>
-img src<br>
+<c><image src="images/observation table2.png"></c><br>
 Expected results: T<sub>bub</sub> = 98.8 °C and T<sub>dew</sub> = 116.5 °C; ψ = 0.086, 0.398, 0.665 and 0.921 at 100, 105, 110 and 115 °C; at 105 °C, x = (0.283, 0.372, 0.345) and y = (0.577, 0.317, 0.107); at 110 °C, ψ = 1.00, 0.87, 0.67, 0.51 and 0.34 at 80, 90, 101.325, 110 and 120 kPa; binary check ψ = 0.451.
