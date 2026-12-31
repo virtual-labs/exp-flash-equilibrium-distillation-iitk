@@ -1,1 +1,1 @@
-## Experiment name
+## Flash (Equilibrium) Distillation
