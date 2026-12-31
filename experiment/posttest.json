@@ -2,20 +2,71 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "A binary feed with z₁ = 0.50 is flashed at conditions where K₁ = 2.0 and K₂ = 0.5. The vapour fraction ψ is:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "0.25",
+        "b": "0.75",
+        "c": "0.50",
+        "d": "1.00"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. Substituting ψ = 0.25 gives f = 0.5/1.25 − 0.25/0.875 = 0.400 − 0.286 = +0.114, which is not zero. The root lies at a larger ψ.",
+        "b": "Explanation 2 for option 2: Incorrect. At ψ = 0.75, f = 0.5/1.75 − 0.25/0.625 = 0.286 − 0.400 = −0.114, which is negative, so the root lies at a smaller ψ.",
+        "c": "Explanation 3 for option 3: Correct. Rachford–Rice gives 0.5(1)/(1 + ψ) + 0.5(−0.5)/(1 − 0.5ψ) = 0. This simplifies to 1 − 0.5ψ = 0.5 + 0.5ψ, so ψ = 0.50.",
+        "d": "Explanation 4 for option 4: Incorrect. ψ = 1 would require the feed to be at or above its dew point. Here Σz<sub>i</sub>/K<sub>i</sub> = 0.25 + 1.0 = 1.25 > 1, so the feed is still two-phase."
+      },
+      "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "For the flash in Question 1 (ψ = 0.50), the mole fraction of component 1 in the liquid is:",
+      "answers": {
+        "a": "0.333",
+        "b": "0.500",
+        "c": "0.667",
+        "d": "0.250"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Correct. x₁ = z₁/[1 + ψ(K₁ − 1)] = 0.50/(1 + 0.5 × 1) = 0.333.",
+        "b": "Explanation 2 for option 2: Incorrect. This is the feed composition. The liquid is depleted in component 1 because K₁ > 1.",
+        "c": "Explanation 3 for option 3: Incorrect. This is the vapour composition, y₁ = K₁x₁ = 2.0 × 0.333 = 0.667, not the liquid composition.",
+        "d": "Explanation 4 for option 4: Incorrect. This is z₁/K₁, which is the liquid composition only at the dew point (ψ = 1), not at ψ = 0.5."
       },
       "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At 95 °C and 101.325 kPa the K-values of benzene, toluene and o-xylene are 1.552, 0.628 and 0.220. For the feed z = (0.40, 0.35, 0.25), the flash drum will contain:",
+      "answers": {
+        "a": "Two phases, with ψ about 0.4",
+        "b": "Superheated vapour only",
+        "c": "Two phases, with ψ about 0.9",
+        "d": "Subcooled liquid only"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. ψ ≈ 0.4 is the result at 105 °C. At 95 °C the feed has not yet reached its bubble point.",
+        "b": "Explanation 2 for option 2: Incorrect. Vapour only would require Σz<sub>i</sub>/K<sub>i</sub> ≤ 1. Here Σz<sub>i</sub>/K<sub>i</sub> = 1.95, far above 1.",
+        "c": "Explanation 3 for option 3: Incorrect. A large vapour fraction occurs close to the dew point (116.5 °C), not below the bubble point.",
+        "d": "Explanation 4 for option 4: Correct. Σz<sub>i</sub>K<sub>i</sub> = 0.4(1.552) + 0.35(0.628) + 0.25(0.220) = 0.896 < 1. The feed is below its bubble point (98.8 °C), so ψ = 0."
+      },
+      "correctAnswer": "d",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "At a fixed flash temperature of 110 °C, increasing the drum pressure from 101.3 kPa to 120 kPa will:",
+      "answers": {
+        "a": "Increase the vapour fraction, because more energy is stored in the feed",
+        "b": "Decrease the vapour fraction, because all K-values fall",
+        "c": "Leave the vapour fraction unchanged, because the temperature is fixed",
+        "d": "Make the feed totally vaporise"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. Raising the pressure at constant T suppresses vaporisation. The simulator gives ψ = 0.67 at 101.3 kPa but 0.34 at 120 kPa.",
+        "b": "Explanation 2 for option 2: Correct. Ki = Pisat/P, so a higher P lowers every K-value. The Rachford–Rice root then moves to a smaller ψ (Figure 3a).",
+        "c": "Explanation 3 for option 3: Incorrect. Fixing T fixes the vapour pressures, but Ki also contains P. Changing P changes the split.",
+        "d": "Explanation 4 for option 4: Incorrect. Total vaporisation happens at lower pressure. At 110 °C the feed is all vapour below about 84 kPa."
+      },
+      "correctAnswer": "b",
       "difficulty": "beginner"
     },
     {
