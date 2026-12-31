@@ -1,1 +1,1 @@
-### Aim of the experiment
+To compute the vapour fraction and the vapour and liquid compositions produced by isothermal flash distillation of a benzene–toluene–o-xylene feed using the Rachford–Rice equation, and to study how flash temperature and pressure change the split.
