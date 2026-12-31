@@ -2,37 +2,88 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "An isothermal flash drum is best described as:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "A column with many equilibrium stages and reflux",
+        "b": "A single equilibrium stage in which vapour and liquid leave in equilibrium",
+        "c": "A vessel in which the feed is totally vaporised",
+        "d": "A heat exchanger with no change of phase"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. Multiple stages and reflux describe a distillation column (Experiment 4). A flash drum has no reflux and no internal stages.",
+        "b": "Explanation 2 for option 2: Correct. The feed partly vaporises in the drum, and the vapour and liquid are separated after reaching equilibrium at the drum T and P. This is exactly one equilibrium stage.",
+        "c": "Explanation 3 for option 3: Incorrect. Total vaporisation (ψ = 1) gives a vapour of the same composition as the feed, so no separation occurs. A useful flash operates between the bubble and dew points.",
+        "d": "Explanation 4 for option 4: Incorrect. A flash depends on partial vaporisation. Without a phase change, the outlet has the feed composition and nothing is separated."
       },
-      "correctAnswer": "a",
+      "correctAnswer": "b",
       "difficulty": "beginner"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "In the Rachford–Rice equation, the unknown that is solved for at fixed T and P is:",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "The feed composition z<sub>i</sub>",
+        "b": "The K-values K<sub>i</sub>",
+        "c": "The vapour fraction ψ = V/F",
+        "d": "The total pressure P"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Explanation 1 for option 1: Incorrect. The feed composition is specified by the user and is an input to the calculation.",
+        "b": "Explanation 2 for option 2: Incorrect. For an ideal system the K-values depend only on T and P, so they are known once the flash conditions are fixed.",
+        "c": "Explanation 3 for option 3: Correct. With z<sub>i</sub> and K<sub>i</sub> known, Σz<sub>i</sub>(K<sub>i</sub> − 1)/[1 + ψ(K<sub>i</sub> − 1)] = 0 is one equation in one unknown, ψ.",
+        "d": "Explanation 4 for option 4: Incorrect. In an isothermal flash P is fixed along with T. Other flash types fix different variables, but P is not the Rachford–Rice unknown here."
       },
       "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "A feed will split into two phases in a flash drum only if the flash temperature lies:",
+      "answers": {
+        "a": "Below the bubble point of the feed",
+        "b": "Between the bubble point and the dew point of the feed",
+        "c": "Above the dew point of the feed",
+        "d": "Exactly at the boiling point of the lightest component"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. Below the bubble point Σz<sub>i</sub>K<sub>i</sub> < 1, so the feed remains a subcooled liquid and ψ = 0.",
+        "b": "Explanation 2 for option 2: Correct. Only between the bubble and dew points are both Σz<sub>i</sub>K<sub>i</sub> > 1 and Σz<sub>i</sub>/K<sub>i</sub> > 1, which gives a root 0 < ψ < 1.",
+        "c": "Explanation 3 for option 3: Incorrect. Above the dew point Σz<sub>i</sub>/K<sub>i</sub> < 1, so the feed is a superheated vapour and ψ = 1.",
+        "d": "Explanation 4 for option 4: Incorrect. The boiling point of pure benzene (80.1 °C) is below the bubble point of the mixture (98.8 °C), so at that temperature the feed is entirely liquid."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "The Rachford–Rice function f(ψ) is easy to solve because:",
+      "answers": {
+        "a": "It is a linear function of ψ",
+        "b": "It decreases monotonically with ψ, so it has a single root between 0 and 1",
+        "c": "It has a root at ψ = 0.5 for every feed",
+        "d": "It does not depend on the K-values"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. ψ appears in the denominator of every term, so f is non-linear (Figure 2).",
+        "b": "Explanation 2 for option 2: Correct. The derivative f′(ψ) = −Σz<sub>i</sub>(K<sub>i</sub> − 1)²/[1 + ψ(K<sub>i</sub> − 1)]² is always negative. A monotonic function crosses zero at most once, so Newton’s method or bisection converges reliably.",
+        "c": "Explanation 3 for option 3: Incorrect. The root depends on z<sub>i</sub>, T and P. For the feed studied it moves from 0.086 at 100 °C to 0.921 at 115 °C.",
+        "d": "Explanation 4 for option 4: Incorrect. The K-values appear in every term. They are exactly how T and P enter the equation."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "In a flash of the benzene–toluene–o-xylene feed at 105 °C, the vapour is enriched in:",
+      "answers": {
+        "a": "o-Xylene, because it has the highest boiling point",
+        "b": "All components equally",
+        "c": "Toluene, because it is present in the middle",
+        "d": "Benzene, because its K-value is greater than 1"
+      },
+      "explanations": {
+        "a": "Explanation 1 for option 1: Incorrect. o-Xylene has the lowest vapour pressure (K = 0.31 at 105 °C), so y₃ = 0.107 is much lower than z₃ = 0.25. It concentrates in the liquid.",
+        "b": "Explanation 2 for option 2: Incorrect. Equal enrichment would require all K-values to equal 1. Here they range from 0.31 to 2.03.",
+        "c": "Explanation 3 for option 3: Incorrect. Toluene’s K-value at 105 °C is 0.851, slightly below 1, so it is mildly depleted in the vapour (y₂ = 0.317 against z₂ = 0.35).",
+        "d": "Explanation 4 for option 4: Correct. With K₁ = 2.03, y₁ = K₁x₁ > x₁, and the vapour contains 57.7 mol % benzene compared with 40 % in the feed."
+      },
+      "correctAnswer": "d",
       "difficulty": "beginner"
     }
   ]
